@@ -1,5 +1,5 @@
 Đồng hồ báo thức (Alarm Clock)
-MCU: STM32F103C8T6
+Vi điều khiển : STM32F103C8T6
 Ngoại vi:
 
 RTC nội (dùng LSE 32.768kHz)
